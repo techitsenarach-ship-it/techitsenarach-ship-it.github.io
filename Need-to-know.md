@@ -1,6 +1,6 @@
 # Need-to-know
 
-> Int'l Computer Security Day — [ชื่อ-นามสกุล] [รหัสนิสิต]
+> Int'l Computer Security Day
 
 ## 1. Keyword
 
